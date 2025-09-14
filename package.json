@@ -1,0 +1,22 @@
+{
+  "name": "todo-stack",
+  "scripts": {
+    "dev:server": "ts-node src/api/server.ts",
+    "dev:cli": "ts-node src/cli/cli.ts",
+    "build": "tsc",
+    "start:server": "node dist/api/server.js",
+    "start:cli": "node dist/cli/cli.js"
+  },
+  "dependencies": {
+    "blessed": "^0.1.81",
+    "express": "^4.19.2",
+    "neo-blessed": "^0.2.0"
+  },
+  "devDependencies": {
+    "@types/blessed": "^0.1.25",
+    "@types/express": "^4.17.21",
+    "@types/node": "^20.11.30",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.6.3"
+  }
+}

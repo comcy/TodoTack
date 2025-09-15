@@ -3,14 +3,18 @@
   "scripts": {
     "dev:server": "ts-node src/api/server.ts",
     "dev:cli": "ts-node src/cli/cli.ts",
-    "build": "tsc",
+  "build": "tsc",
+  "dev:daemon": "ts-node src/daemon/reminderDaemon.ts",
+  "start:daemon": "node dist/daemon/reminderDaemon.js",
     "start:server": "node dist/api/server.js",
     "start:cli": "node dist/cli/cli.js"
   },
   "dependencies": {
+    "@types/node-notifier": "^8.0.5",
     "blessed": "^0.1.81",
     "express": "^4.19.2",
-    "neo-blessed": "^0.2.0"
+    "neo-blessed": "^0.2.0",
+    "node-notifier": "^10.0.1"
   },
   "devDependencies": {
     "@types/blessed": "^0.1.25",
